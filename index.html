@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dinesh Kumar | Higher Education Admission Guidance — Karnataka &amp; South India</title>
+  <style>
+    :root {
+      --primary: #0b5d7a;       /* Deep Sea Blue */
+      --primary-light: #1493a6; /* Bright Turquoise */
+      --accent: #f59e0b;        /* Warm Amber */
+      --accent-hover: #d97706;
+      --bg-light: #f4fafb;      /* Soft airy background */
+      --surface: #ffffff;
+      --text-dark: #0f2933;
+      --text-muted: #47626d;
+      --border: #d7e7ec;
+      --whatsapp: #16a34a;
+      --whatsapp-hover: #15803d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary);
+      text-decoration: none;
+      letter-spacing: -0.3px;
+    }
+
+    .brand span {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--primary-light);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary-light);
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #ffffff !important;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.9rem !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary-light);
+    }
+
+    /* Hero Section - Clean & Minimal */
+    .hero {
+      background: linear-gradient(135deg, #ffffff 0%, #e6f6f9 55%, #fff8eb 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 110px 20px 100px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: #e0f2f7;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 5.5vw, 4rem);
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.12;
+      margin-bottom: 20px;
+      letter-spacing: -0.8px;
+    }
+
+    .hero p {
+      font-size: clamp(1.1rem, 2vw, 1.3rem);
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto 38px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 28px;
+      border-radius: 999px;
+      font-size: 1.02rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 6px 16px rgba(11, 93, 122, 0.12);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #ffffff;
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-hover);
+    }
+
+    .btn-call {
+      background: var(--accent);
+      color: #1f1600;
+    }
+
+    .btn-call:hover {
+      background: var(--accent-hover);
+      color: #ffffff;
+    }
+
+    .hero-email-link {
+      display: inline-block;
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      font-size: 0.98rem;
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 20px;
+    }
+
+    .section-alt {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 3.8vw, 2.9rem);
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.18;
+      margin-bottom: 14px;
+      letter-spacing: -0.5px;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 720px;
+      margin-bottom: 36px;
+    }
+
+    .detailed-para {
+      font-size: 1.05rem;
+      color: #26414c;
+      margin-bottom: 18px;
+      max-width: 880px;
+    }
+
+    /* Grids & Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-top: 28px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 22px;
+      margin-top: 28px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 4px 14px rgba(11, 93, 122, 0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .section-alt .card {
+      background: var(--bg-light);
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(11, 93, 122, 0.1);
+    }
+
+    .card h3 {
+      font-size: 1.35rem;
+      color: var(--primary);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .card p {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .tag {
+      background: #e0f2f7;
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    /* Step Cards */
+    .step-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #1f1600;
+      font-weight: 800;
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+    }
+
+    /* Contact Cards */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+      margin-top: 30px;
+    }
+
+    .contact-card {
+      display: block;
+      text-decoration: none;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      text-align: center;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .contact-card:hover {
+      border-color: var(--primary-light);
+      transform: translateY(-3px);
+    }
+
+    .contact-card .label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--primary-light);
+      margin-bottom: 8px;
+    }
+
+    .contact-card .value {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--primary);
+      word-break: break-word;
+    }
+
+    .contact-card .hint {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    /* Footer & Compliance */
+    footer {
+      background: #083e52;
+      color: #d9eef5;
+      padding: 46px 20px 36px;
+      font-size: 0.92rem;
+    }
+
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .disclaimer-box {
+      background: rgba(255, 255, 255, 0.08);
+      border-left: 4px solid var(--accent);
+      padding: 18px 20px;
+      border-radius: 8px;
+      margin: 22px 0;
+      line-height: 1.65;
+      color: #eaf6fa;
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      padding-top: 18px;
+      margin-top: 18px;
+      font-size: 0.86rem;
+    }
+
+    /* Floating Action Buttons (Right) */
+    .floating-bar {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      z-index: 200;
+    }
+
+    .fab {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 18px;
+      border-radius: 999px;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+    }
+
+    .fab-wa {
+      background: var(--whatsapp);
+    }
+
+    .fab-call {
+      background: var(--primary);
+    }
+
+    /* Edit Mode Toolbar (Bottom Left) */
+    .edit-toolbar {
+      position: fixed;
+      left: 18px;
+      bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 300;
+    }
+
+    .edit-btn {
+      border: none;
+      cursor: pointer;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      font-family: inherit;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+      transition: transform 0.15s ease, background-color 0.2s ease;
+    }
+
+    .edit-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    #toggleEditBtn {
+      background: #0f2933;
+      color: #ffffff;
+    }
+
+    #toggleEditBtn.active {
+      background: var(--accent);
+      color: #1f1600;
+    }
+
+    #downloadHtmlBtn {
+      display: none;
+      background: var(--primary-light);
+      color: #ffffff;
+    }
+
+    #downloadHtmlBtn.visible {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #editNotice {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: var(--accent);
+      color: #1f1600;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 8px 16px;
+      z-index: 400;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    body.editing-active #editNotice {
+      display: block;
+    }
+
+    body.editing-active header {
+      top: 36px;
+    }
+
+    body.editing-active [contenteditable="true"] {
+      outline: 2px dashed rgba(20, 147, 166, 0.55);
+      outline-offset: 4px;
+      border-radius: 6px;
+      cursor: text;
+    }
+
+    body.editing-active [contenteditable="true"]:focus {
+      outline: 2px solid var(--accent);
+      background-color: rgba(245, 158, 11, 0.08);
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 78px 18px 72px;
+      }
+      section {
+        padding: 58px 18px;
+      }
+      .nav-links {
+        gap: 12px;
+      }
+      .edit-btn, .fab {
+        padding: 10px 14px;
+        font-size: 0.82rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Edit Mode Top Banner -->
+  <div id="editNotice">
+    Edit Mode ON — Tap any text on the page to edit it. Click "Download Updated HTML" when finished.
+  </div>
+
+  <!-- Editable Website Content -->
+  <div id="editableRoot">
+    <!-- Navigation -->
+    <header>
+      <div class="nav-container">
+        <a href="#top" class="brand">
+          Dinesh Kumar
+          <span>Higher Education Admission Advisor</span>
+        </a>
+        <nav class="nav-links">
+          <a href="#about">About</a>
+          <a href="#streams">Courses</a>
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#contact" class="nav-cta">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Section 1: Minimal Hero Screen -->
+    <section id="top" class="hero">
+      <div class="hero-inner">
+        <div class="hero-badge">Karnataka &amp; South India Admissions</div>
+        <h1>Higher Education Admissions — Simplified.</h1>
+        <p>Independent guidance for Medical, Engineering, MBA &amp; professional degree admissions for students and families across India.</p>
+        <div class="hero-buttons">
+          <a href="https://wa.me/919742240472?text=Hello%20Dinesh%20ji%2C%20I%20would%20like%20guidance%20regarding%20higher%20education%20admissions." class="btn btn-whatsapp" target="_blank" rel="noopener">
+            WhatsApp Now
+          </a>
+          <a href="tel:+919742240472" class="btn btn-call">
+            Call +91 97422 40472
+          </a>
+        </div>
+        <a href="mailto:contact@dineshkumaradmissions.in?subject=Admission%20Guidance%20Inquiry" class="hero-email-link">
+          Email: contact@dineshkumaradmissions.in
+        </a>
+      </div>
+    </section>
+
+    <!-- Section 2: About Dinesh Kumar -->
+    <section id="about" class="section-alt">
+      <div class="container">
+        <h2 class="section-title">Bridging the Gap for Out-of-State Families</h2>
+        <p class="section-subtitle">Clear, grounded information for parents exploring top private and deemed universities in Bengaluru, Karnataka, and neighbouring states.</p>
+        <p class="detailed-para">
+          Every year, thousands of students from North, Central, and Eastern India look toward Karnataka, Tamil Nadu, Maharashtra, and Telangana for quality higher education in medicine, engineering, and management. For families without local contacts, navigating multiple entrance exams, institutional counselling rounds, official fee structures, hostel safety, and college accreditation can feel overwhelming.
+        </p>
+        <p class="detailed-para">
+          Dinesh Kumar serves as a dedicated local point of contact to simplify this journey. By focusing on honest communication, verified institutional options, and structured timelines, families receive practical guidance tailored to the student’s academic score, preferred stream, and budget—helping parents make confident, informed decisions before visiting campus.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 3: Academic Streams -->
+    <section id="streams">
+      <div class="container">
+        <h2 class="section-title">Courses &amp; Admission Pathways</h2>
+        <p class="section-subtitle">Structured counselling across undergraduate and postgraduate disciplines under official university, regulatory, and institutional quota norms.</p>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Medical &amp; Allied Health Sciences</h3>
+            <p>
+              Comprehensive guidance for students aspiring to join medical and healthcare institutions through NEET and official state or deemed university counselling rounds. We help families compare tuition structures, hospital attachments, clinical exposure, and hostel infrastructure across recognized colleges.
+            </p>
+            <p>
+              Guidance is also available for alternative medicine and allied health careers with strong long-term demand in India and abroad.
+            </p>
+            <div class="tag-list">
+              <span class="tag">MBBS</span>
+              <span class="tag">BDS</span>
+              <span class="tag">BAMS / BHMS</span>
+              <span class="tag">B.Sc Nursing</span>
+              <span class="tag">B.Pharm / Pharm.D</span>
+              <span class="tag">BPT</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Engineering &amp; Technology</h3>
+            <p>
+              Navigating B.E. and B.Tech admissions across Bengaluru’s prominent engineering institutions via KCET, COMEDK UGET, JEE Main, and official university institutional pathways. We assist parents in weighing branch selection against college reputation, placement records, and overall four-year cost.
+            </p>
+            <p>
+              Special focus is placed on high-growth specializations alongside established core engineering disciplines.
+            </p>
+            <div class="tag-list">
+              <span class="tag">CSE &amp; IT</span>
+              <span class="tag">AI &amp; ML</span>
+              <span class="tag">Data Science</span>
+              <span class="tag">ECE &amp; EEE</span>
+              <span class="tag">Mechanical</span>
+              <span class="tag">Civil</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Management &amp; Postgraduate Programs</h3>
+            <p>
+              Advisory support for MBA, PGDM, and MCA aspirants evaluating B-schools and private universities in Bengaluru and neighbouring education hubs. We review entrance exam pathways including CAT, MAT, CMAT, KMAT, and Karnataka PGCET, helping students shortlist programs aligned with their career goals.
+            </p>
+            <p>
+              Parameters covered include AICTE/UGC approvals, specialization depth, industry internships, and average placement trends.
+            </p>
+            <div class="tag-list">
+              <span class="tag">MBA</span>
+              <span class="tag">PGDM</span>
+              <span class="tag">MCA</span>
+              <span class="tag">M.Tech</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Undergraduate &amp; Professional Degrees</h3>
+            <p>
+              Beyond medicine and engineering, Karnataka offers respected campuses for commerce, computer applications, law, design, and life sciences. We help students identify multidisciplinary universities that match their interests and long-term postgraduate plans.
+            </p>
+            <p>
+              Parents receive clear comparisons on campus life, academic calendar, and direct university admission procedures.
+            </p>
+            <div class="tag-list">
+              <span class="tag">BBA</span>
+              <span class="tag">BCA</span>
+              <span class="tag">B.Com</span>
+              <span class="tag">BA LLB / BBA LLB</span>
+              <span class="tag">Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Connected Support Services -->
+    <section id="services" class="section-alt">
+      <div class="container">
+        <h2 class="section-title">End-to-End Advisory Beyond Admission</h2>
+        <p class="section-subtitle">Connected support services designed to give visiting parents and out-of-state students complete peace of mind.</p>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>College Shortlisting &amp; Fee Comparison</h3>
+            <p>
+              Instead of sifting through scattered online forums, families receive a side-by-side shortlist comparing official tuition fees, hostel charges, accreditation status, location, and previous academic cutoffs tailored to the student’s profile.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Counselling &amp; Choice-Filling Strategy</h3>
+            <p>
+              Step-by-step awareness of counselling schedules for NEET, KEA, COMEDK, and university portals. We explain round-by-round movement, upgrade rules, and branch-versus-campus trade-offs so families avoid missed deadlines.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Documentation &amp; Verification Checklist</h3>
+            <p>
+              Out-of-state students often face last-minute delays over missing migration certificates, eligibility letters, or board verifications. We provide a clear checklist before reporting dates so paperwork is completed smoothly.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Campus Visit Coordination</h3>
+            <p>
+              When parents travel to Bengaluru or nearby cities from North India, we help plan practical campus visit itineraries so you can inspect laboratories, classrooms, libraries, and surrounding neighbourhoods firsthand.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Hostel &amp; PG Relocation Orientation</h3>
+            <p>
+              Settling into a new city matters just as much as choosing the right college. We share practical orientation on campus hostels, reliable nearby PG options, food preferences, and local commute connectivity.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Education Loan &amp; Scholarship Guidance</h3>
+            <p>
+              Information on standard documentation required by banks for education loans—such as fee structure letters and bonafide certificates—along with awareness of official merit-based institutional scholarships where applicable.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: How It Works -->
+    <section id="process">
+      <div class="container">
+        <h2 class="section-title">A Clear, Step-by-Step Journey</h2>
+        <p class="section-subtitle">Simple, transparent coordination from your very first phone call until your child settles into campus.</p>
+
+        <div class="grid-4">
+          <div class="card">
+            <div class="step-number">1</div>
+            <h3>Profile Discussion</h3>
+            <p>Share academic marks, entrance exam status, preferred course, location preference, and comfortable budget range over a quick call or WhatsApp message.</p>
+          </div>
+
+          <div class="card">
+            <div class="step-number">2</div>
+            <h3>Curated Shortlist</h3>
+            <p>Receive a practical list of suitable colleges in Karnataka and neighbouring states with transparent official fee structures and approval details.</p>
+          </div>
+
+          <div class="card">
+            <div class="step-number">3</div>
+            <h3>Counselling &amp; Visits</h3>
+            <p>Get ongoing guidance through official application portals, counselling rounds, institutional procedures, and planned campus visits.</p>
+          </div>
+
+          <div class="card">
+            <div class="step-number">4</div>
+            <h3>Documentation &amp; Joining</h3>
+            <p>Complete document readiness, eligibility formalities, and local hostel orientation so the transition into college life is smooth and stress-free.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Direct Contact -->
+    <section id="contact" class="section-alt">
+      <div class="container">
+        <h2 class="section-title">Speak Directly With Dinesh Kumar</h2>
+        <p class="section-subtitle">Have questions about courses, eligibility, or upcoming counselling timelines? Reach out directly by phone, WhatsApp, or email.</p>
+
+        <div class="contact-grid">
+          <a href="tel:+919742240472" class="contact-card">
+            <div class="label">Call Directly</div>
+            <div class="value">+91 97422 40472</div>
+            <div class="hint">Tap to place a phone call</div>
+          </a>
+
+          <a href="https://wa.me/919742240472?text=Hello%20Dinesh%20ji%2C%20I%20would%20like%20to%20discuss%20college%20admissions." class="contact-card" target="_blank" rel="noopener">
+            <div class="label">WhatsApp Chat</div>
+            <div class="value">+91 97422 40472</div>
+            <div class="hint">Tap to message on WhatsApp</div>
+          </a>
+
+          <a href="mailto:contact@dineshkumaradmissions.in?subject=Admission%20Guidance%20Inquiry" class="contact-card">
+            <div class="label">Email Inquiry</div>
+            <div class="value">contact@dineshkumaradmissions.in</div>
+            <div class="hint">Send student profile &amp; course details</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer & Legal Disclaimer -->
+    <footer>
+      <div class="footer-inner">
+        <strong>Dinesh Kumar — Independent Higher Education Admission Advisor</strong>
+        <p style="margin-top: 4px; color: #b8dce8;">Serving families across India for admissions in Karnataka, Tamil Nadu, Maharashtra, and Telangana.</p>
+
+        <div class="disclaimer-box">
+          <strong>Important Disclaimer:</strong> Dinesh Kumar provides independent education information, college shortlisting, and admission counselling guidance only. We are not affiliated with any government authority, examination board, or regulatory body (including NMC, AICTE, KEA, COMEDK, or MCC). All admissions, eligibility decisions, seat allocations, and institutional/management quota procedures are governed strictly by the respective universities and regulatory authorities. All tuition and institutional fees are payable directly by the student/parent to the concerned college or university through official channels. We do not guarantee admission to any specific college or course.
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 Dinesh Kumar. All rights reserved.</span>
+          <span>Phone / WhatsApp: +91 97422 40472</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Floating Quick-Action Buttons (Right) -->
+  <div class="floating-bar">
+    <a href="https://wa.me/919742240472?text=Hello%20Dinesh%20ji%2C%20I%20need%20admission%20guidance." class="fab fab-wa" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="tel:+919742240472" class="fab fab-call">Call Now</a>
+  </div>
+
+  <!-- Edit Mode Controls (Bottom Left) -->
+  <div class="edit-toolbar">
+    <button type="button" id="downloadHtmlBtn" class="edit-btn">Download Updated HTML</button>
+    <button type="button" id="toggleEditBtn" class="edit-btn">Edit Mode: OFF</button>
+  </div>
+
+  <script>
+    (function () {
+      const toggleBtn = document.getElementById('toggleEditBtn');
+      const downloadBtn = document.getElementById('downloadHtmlBtn');
+      const editableRoot = document.getElementById('editableRoot');
+      let isEditing = false;
+
+      // Prevent links from navigating while editing so you can click and edit their text
+      editableRoot.addEventListener('click', function (e) {
+        if (isEditing && e.target.closest('a')) {
+          e.preventDefault();
+        }
+      });
+
+      toggleBtn.addEventListener('click', function () {
+        isEditing = !isEditing;
+        document.body.classList.toggle('editing-active', isEditing);
+        editableRoot.setAttribute('contenteditable', isEditing ? 'true' : 'false');
+        toggleBtn.classList.toggle('active', isEditing);
+        toggleBtn.textContent = isEditing ? 'Edit Mode: ON' : 'Edit Mode: OFF';
+        downloadBtn.classList.toggle('visible', isEditing);
+      });
+
+      downloadBtn.addEventListener('click', function () {
+        // Clone document so the downloaded file opens cleanly with Edit Mode turned OFF
+        const docClone = document.documentElement.cloneNode(true);
+        const clonedBody = docClone.querySelector('body');
+        const clonedRoot = docClone.querySelector('#editableRoot');
+        const clonedToggle = docClone.querySelector('#toggleEditBtn');
+        const clonedDownload = docClone.querySelector('#downloadHtmlBtn');
+
+        clonedBody.classList.remove('editing-active');
+        if (clonedRoot) clonedRoot.setAttribute('contenteditable', 'false');
+        if (clonedToggle) {
+          clonedToggle.classList.remove('active');
+          clonedToggle.textContent = 'Edit Mode: OFF';
+        }
+        if (clonedDownload) {
+          clonedDownload.classList.remove('visible');
+        }
+
+        const htmlContent = '<!DOCTYPE html>\n' + docClone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'dinesh-kumar.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      });
+    })();
+  </script>
+
+</body>
+</html>
